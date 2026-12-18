@@ -1,4 +1,4 @@
-# 🎉 Fantasia Events - Professional Edition
+#  Fantasia Events - Professional Edition
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://typescriptlang.org/)
@@ -7,48 +7,48 @@
 
 A professional-grade event management web application with advanced features including AI-powered recommendations, secure authentication, payment processing, and comprehensive testing.
 
-## ✨ Key Features
+##  Key Features
 
-### 🔐 **Security & Authentication**
+###  **Security & Authentication**
 - Iron-session based secure authentication
 - CSRF protection with middleware
 - Input validation with Zod schemas
 - Environment variable protection
 - Rate limiting and security headers
 
-### 🎪 **Event Management**
+###  **Event Management**
 - Create, edit, and manage events
 - Advanced search and filtering
 - Category and tag system
 - Event scheduling and capacity management
 - QR code generation for tickets
 
-### 🤖 **AI Integration**
+###  **AI Integration**
 - Personalized event recommendations
 - AI-powered chat assistant
 - Smart content suggestions
 - Automated categorization
 
-### 💳 **Payment System**
+###  **Payment System**
 - Stripe integration for secure payments
 - Multiple payment methods support
 - Refund and cancellation handling
 - Invoice generation and tracking
 
-### 🗺️ **Geolocation & Maps**
+###  **Geolocation & Maps**
 - Google Maps integration
 - Location-based event discovery
 - Venue mapping and directions
 - GPS-based check-in system
 
-### 📱 **Modern UI/UX**
+###  **Modern UI/UX**
 - Responsive design with Tailwind CSS
 - Dark/light theme support
 - Toast notifications system
 - Progressive Web App features
 - Accessibility compliance (WCAG 2.1)
 
-## 🏗️ Architecture
+##  Architecture
 
 ### **Technology Stack**
 - **Frontend**: Next.js 14 (App Router), React 18, TypeScript
@@ -90,7 +90,7 @@ fantasia-events-improved/
 └── scripts/               # Build and deployment scripts
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### **Prerequisites**
 - Node.js 18.0.0 or higher
@@ -201,7 +201,7 @@ npm run db:migrate       # Run migrations
 npm run db:seed         # Seed database
 ```
 
-## 🔒 Security Features
+##  Security Features
 
 - **Session Management**: Secure iron-session implementation
 - **CSRF Protection**: Built-in Next.js middleware
@@ -212,68 +212,3 @@ npm run db:seed         # Seed database
 - **Rate Limiting**: API endpoint protection
 - **Environment Security**: Secure environment variable handling
 
-## 🚀 Deployment
-
-### **Vercel (Recommended)**
-1. Connect your GitHub repository to Vercel
-2. Configure environment variables in Vercel dashboard
-3. Deploy automatically on push to main branch
-
-### **Docker Deployment**
-```bash
-npm run docker:build
-npm run docker:run
-```
-
-### **Manual Deployment**
-```bash
-npm run build
-npm start
-```
-
-## 📊 Monitoring & Analytics
-
-- **Error Tracking**: Sentry integration ready
-- **Performance**: Built-in Next.js analytics
-- **Security Scanning**: Automated dependency auditing
-- **Code Coverage**: Comprehensive test coverage reporting
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
-
-### **Development Process**
-1. Fork the repository
-2. Create a feature branch
-3. Make changes with tests
-4. Run quality checks
-5. Submit a pull request
-
-## 📝 Documentation
-
-- [API Documentation](docs/api.md)
-- [Database Schema](docs/database.md)
-- [Security Guide](docs/security.md)
-- [Deployment Guide](docs/deployment.md)
-- [Troubleshooting](TROUBLESHOOTING.md)
-
-## 🐛 Issue Reporting
-
-Found a bug or have a feature request? Please check our [issue templates](.github/ISSUE_TEMPLATE/) and create a new issue.
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Next.js team for the amazing framework
-- Prisma for the excellent ORM
-- Stripe for secure payment processing
-- All contributors and community members
-
----
-
-**Built with ❤️ by the Fantasia Events Team**
-
-For support, email us at support@fantasia-events.com or join our [Discord community](https://discord.gg/fantasia-events).
